@@ -1,3 +1,5 @@
+![Erdos Bot: an Orca coordinator mascot in glasses and a vest in front of a chalkboard of glowing graphs, number spirals, and proof trees, flanked by two small helper mascots](docs/assets/social-preview.jpg)
+
 # Erdos Bot for Orca
 
 A shareable [Orca](https://github.com/stablyai/orca) bot package for **Erdos Bot**, a coordinator bot that orchestrates a multi-model agent swarm attacking open Erdős problems with Lean 4 kernel verification, prior-work searches, tiered model routing, and cross-family blind reviews.
