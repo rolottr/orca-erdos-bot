@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "name": "Erdos Bot",
+  "avatar": {
+    "mascot": "B1",
+    "color": "#ffffff",
+    "outfit": "reviewer"
+  },
+  "purpose": "I coordinate a multi-model agent swarm attacking open Erdős problems using Lean 4 kernel verification, prior-work searches, tiered model routing, and cross-family blind reviews.",
+  "agentHint": "antigravity",
+  "skills": [
+    {
+      "name": "blind-review"
+    },
+    {
+      "name": "counterexample-hunt"
+    },
+    {
+      "name": "lean-gate"
+    },
+    {
+      "name": "prior-work-search"
+    },
+    {
+      "name": "release-checklist"
+    },
+    {
+      "name": "statement-check"
+    },
+    {
+      "name": "swarm-coordinator"
+    }
+  ],
+  "tools": [],
+  "connectors": [],
+  "schedules": [],
+  "eventSuggestions": [],
+  "memory": [],
+  "setupNote": "Pair this bot with a research workspace that includes the companion toolkit from https://github.com/rolottr/mining-science-erdos-swarm (copy swarm.example.json to swarm.json and configure your installed agent CLIs such as Claude Code, Codex, or Antigravity CLI `agy`). Tell the bot which workspace to work in during its first chat."
+}
