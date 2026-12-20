@@ -20,6 +20,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      - name: trust checkout directory inside container
+        run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
       - name: validate package and push commit history
         if: github.event_name != 'pull_request'
         run: python3 scripts/validate_bot.py --check-git-authors
