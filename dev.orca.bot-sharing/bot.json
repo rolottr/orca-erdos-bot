@@ -6,17 +6,26 @@
     "color": "#ffffff",
     "outfit": "reviewer"
   },
-  "purpose": "I coordinate a multi-model agent swarm attacking open Erdős problems using Lean 4 kernel verification, prior-work searches, tiered model routing, and cross-family blind reviews.",
+  "purpose": "I coordinate multi-model agent swarms on open Erdős problems with Lean 4 gates, check-first scripts, lemma maps, stop rules, new-pathways discovery, and blind cross-family reviews.",
   "agentHint": "antigravity",
   "skills": [
     {
       "name": "blind-review"
     },
     {
+      "name": "check-first"
+    },
+    {
       "name": "counterexample-hunt"
     },
     {
       "name": "lean-gate"
+    },
+    {
+      "name": "lemma-map"
+    },
+    {
+      "name": "new-pathways"
     },
     {
       "name": "prior-work-search"
@@ -28,6 +37,9 @@
       "name": "statement-check"
     },
     {
+      "name": "stop-rule"
+    },
+    {
       "name": "swarm-coordinator"
     }
   ],
@@ -36,5 +48,5 @@
   "schedules": [],
   "eventSuggestions": [],
   "memory": [],
-  "setupNote": "Pair this bot with a research workspace that includes the companion toolkit from https://github.com/rolottr/mining-science-erdos-swarm (copy swarm.example.json to swarm.json and configure your installed agent CLIs such as Claude Code, Codex, or Antigravity CLI `agy`). Tell the bot which workspace to work in during its first chat."
+  "setupNote": "Pair this bot with a research workspace that includes the companion toolkit from https://github.com/rolottr/mining-science-erdos-swarm (copy swarm.example.json to swarm.json and configure your installed agent CLIs such as Claude Code, Codex, Antigravity CLI `agy`, or opencode). For heavy searches and Lean/Mathlib builds, point jobs.host at a dedicated Linux compute host with bounded cgroup limits (--cpus, --mem, --wall) and a shared Lean lockfile (--lock). Tell the bot which workspace to coordinate during its first chat."
 }
