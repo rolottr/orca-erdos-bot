@@ -6,11 +6,11 @@ A shareable [Orca](https://github.com/stablyai/orca) bot package for **Erdos Bot
 
 ## What is included
 
-This repository follows Orca's bot-package layout (`dev.orca.bot-sharing/bot.json`, `SOUL.md`, and `skills/<name>/SKILL.md`) and ships the full 11-skill suite aligned with [`rolottr/mining-science-erdos-swarm`](https://github.com/rolottr/mining-science-erdos-swarm):
+This repository follows Orca's bot-package layout (`dev.orca.bot-sharing/bot.json`, `SOUL.md`, and `skills/<name>/SKILL.md`) and ships the full 12-skill suite aligned with [`rolottr/mining-science-erdos-swarm`](https://github.com/rolottr/mining-science-erdos-swarm):
 
 | Path | Purpose |
 | --- | --- |
-| `dev.orca.bot-sharing/bot.json` | Orca bot-sharing manifest (`schemaVersion: 1`): bot name, mascot look, purpose, agent hint, all 11 declared skills, and setup note |
+| `dev.orca.bot-sharing/bot.json` | Orca bot-sharing manifest (`schemaVersion: 1`): bot name, mascot look, purpose, agent hint, all 12 declared skills, and setup note |
 | `SOUL.md` | Coordinator persona, prioritized goals, independent-desk & multi-host scaling rules, standing verification gates, worker tiering policy, and safety guardrails |
 | `skills/new-pathways/SKILL.md` | Outside-the-box discovery: target-shape triage, 5-line Banned-Graveyard Card, calibrated witness-first funnel & obstruction-breaking structural synthesis, kill-fast crucible, and hard kill switch |
 | `skills/check-first/SKILL.md` | Deterministic small-case check + mandatory `--self-test` planted failing variant in the same round as every claimed lemma, inequality, reduction, or transfer step |
@@ -22,7 +22,8 @@ This repository follows Orca's bot-package layout (`dev.orca.bot-sharing/bot.jso
 | `skills/counterexample-hunt/SKILL.md` | Bounded CPU-backed counterexample and finite certificate search with mandatory calibration gate and independent cross-checking |
 | `skills/lean-gate/SKILL.md` | Mechanical Lean 4 verification gate (`tools/lean_gate.py`: `lake build`, `leanchecker` replay, axiom audit, bridge check) with serialized compute-host builds |
 | `skills/blind-review/SKILL.md` | Cross-family blind proof review (Lean and prose) given claim, `check-first` evidence, and `lemma-map` premises — never the author's verdict |
-| `skills/release-checklist/SKILL.md` | Pre-release and update verification checklist (human-gated external submissions, plus private-hold option for promising partial leads) |
+| `skills/release-checklist/SKILL.md` | Pre-release and update verification checklist (authorship consistency, scope honesty, human-submitted external releases, plus private-hold option for promising partial leads) |
+| `skills/palomar-packaging/SKILL.md` | Palomar Registry packaging under the registry's current rules: Lean `module`-system port, `Challenge`/`Solution` split, `comparator.json`, `formalization.yaml`, `tools/palomar_check.py`, second-kernel dry runs, and human-submitted registry handoff |
 
 No personal memory, chat history, credentials, machine-specific paths, or connectors are included.
 
@@ -49,7 +50,7 @@ Orca's **New bot → From a link…** currently accepts Orca Cloud share links (
    - If Orca detects bots from other apps on your computer, click **From export** to switch to folder import.
 3. Drop or choose the cloned `orca-erdos-bot` folder.
 4. Name the bot (for example, `Erdos Bot`), choose your preferred agent (Claude Code, Codex, Antigravity CLI `agy`, or any supported Orca agent), and click **Import**.
-5. In the bot's first chat, review the agent-assisted import plan — verifying the proposed `SOUL.md` and all 11 skills before approving — so Orca installs only the bot payload cleanly.
+5. In the bot's first chat, review the agent-assisted import plan — verifying the proposed `SOUL.md` and all 12 skills before approving — so Orca installs only the bot payload cleanly.
 
 ### Option 2: Copy directly into an Orca bot home
 
